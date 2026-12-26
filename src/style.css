@@ -393,3 +393,11 @@ body:has(.reader){background:#d9b086 url('/library-desk.png') center/cover fixed
 
 .visitor-counter{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));z-index:80;width:82px;height:82px;border:2px solid #d9bd82;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fffdf4,#f1e4c8 72%,#dfc89a);box-shadow:0 4px 14px #34241955,inset 0 0 0 4px #fff8e6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;color:#5e4932;text-align:center;pointer-events:none}.visitor-counter>span{font-size:17px;line-height:1.05}.visitor-counter strong{font-size:19px;line-height:1.2;font-variant-numeric:tabular-nums}.visitor-counter small{font:700 9px/1.2 'Cairo',sans-serif;color:#806747}
 @media(max-width:650px){.visitor-counter{width:70px;height:70px;left:max(10px,env(safe-area-inset-left));bottom:max(10px,env(safe-area-inset-bottom))}.visitor-counter strong{font-size:17px}}
+
+/* Romeo's pages use an illustrated picture-book composition: edge-to-edge art with a clean, overlapping reading area. */
+.real-flip-book .picture-book-page{overflow:hidden;background:linear-gradient(150deg,#fffdf6,#f7eedb 75%,#fffaf0)}
+.real-flip-book .picture-book-page .story-illustration{position:relative;z-index:1;width:calc(100% + 62px);height:205px;flex:none;object-fit:cover;margin:2px -31px 0;border:0;outline:0;border-radius:5px 28px 8px 20px;box-shadow:0 8px 18px #47331c38;clip-path:polygon(0 0,100% 0,100% 91%,96% 94%,100% 98%,0 100%)}
+.real-flip-book .picture-book-page .book-prose{position:relative;z-index:2;flex:1;min-height:0;max-height:none;overflow:hidden;margin:-21px -10px 0;padding:14px 13px 9px;background:linear-gradient(180deg,#fffdf4f7 0%,#fffdf4 18%,#fffdf4 100%);border:1px solid #e9dcc2;border-radius:16px 16px 4px 4px;box-shadow:0 -5px 15px #fffdf4a8;color:#382f27;font-size:16px;line-height:1.75;text-align:right}
+.real-flip-book .picture-book-page .book-prose p{margin:0 0 .5em;text-indent:0}
+.real-flip-book .picture-book-page .book-prose p+p{padding-top:3px;border-top:1px solid #e8ddca}
+@media(max-width:650px){.real-flip-book .picture-book-page .story-illustration{width:calc(100% + 48px);height:183px;margin:0 -24px 0;border-radius:4px 23px 7px 17px}.real-flip-book .picture-book-page .book-prose{margin:-18px -7px 0;padding:11px 11px 7px;font-size:15px;line-height:1.72}}
