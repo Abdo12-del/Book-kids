@@ -406,3 +406,5 @@ body:has(.reader){background:#d9b086 url('/library-desk.png') center/cover fixed
 .real-flip-book .picture-book-page .picture-book-text p{margin:0 0 .55em;text-indent:0}
 .real-flip-book .picture-book-page .story-illustration{display:block;position:absolute;z-index:0;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);object-fit:cover;object-position:center center;margin:0;border:0;outline:0;border-radius:0;box-shadow:none;clip-path:none}
 @media(max-width:650px){.real-flip-book .picture-book-page{padding:13px 14px 24px;border-width:6px}.real-flip-book .picture-book-page:before{height:86%;background:linear-gradient(180deg,#fbf7eb 0%,#fbf7eb 94%,#fbf7ebed 98%,#fbf7eb00 100%)}.real-flip-book .picture-book-page .chapter-heading{padding-top:7px}.real-flip-book .picture-book-page .picture-book-text{font-size:14px;line-height:1.58;padding:3px 1px 7px}}
+.real-flip-book .picture-book-opening:before{height:59%;background:linear-gradient(180deg,#fbf7eb 0%,#fbf7eb 94%,#fbf7ebed 98%,#fbf7eb00 100%)}
+@media(max-width:650px){.real-flip-book .picture-book-opening:before{height:63%;background:linear-gradient(180deg,#fbf7eb 0%,#fbf7eb 93%,#fbf7ebed 98%,#fbf7eb00 100%)}}
