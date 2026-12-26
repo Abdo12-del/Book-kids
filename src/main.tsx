@@ -130,8 +130,8 @@ function App(){
    const paragraphs=story.text.split(/\n+/); const chunks:string[]=[]; let current='';
    for(const paragraph of paragraphs){
     for(const word of paragraph.trim().split(/\s+/).filter(Boolean)){
-     const illustratedRomeo=storyIndex<=1&&chunks.length<7;
-     const pageLimit=illustratedRomeo?(chunks.length===0?180:205):(chunks.length===0?230:320);
+     const illustratedRomeo=storyIndex<=1;
+     const pageLimit=storyIndex===0?118:illustratedRomeo?(chunks.length===0?180:205):(chunks.length===0?230:320);
      if(current && current.length+word.length+1>pageLimit){chunks.push(current);current='';}
      current+=(current&&!current.endsWith('\n')?' ':'')+word;
     }
