@@ -139,7 +139,7 @@ function App(){
    }
    if(current.trim())chunks.push(current.trim());
    if(!chunks.length)chunks.push('');
-   chunks.forEach((text,index)=>result.push({kind:'story',label:index?'تابع الحكاية':story.category,title:story.title,text:text.trim(),author:story.author,storyIndex,continuation:index>0,illustration:storyIndex===0?`/sarah-palestine-${index%3+1}.jpg`:storyIndex===1?['/romeo-forest.jpg','/romeo-storybird.jpg','/romeo-fox-fall.jpg','/romeo-grandma.jpg','/romeo-magic-shoes.jpg','/romeo-apology.jpg','/romeo-song.jpg'][index%7]:undefined}));
+   chunks.forEach((text,index)=>result.push({kind:'story',label:index?'تابع الحكاية':story.category,title:story.title,text:text.trim(),author:story.author,storyIndex,continuation:index>0,illustration:storyIndex===0?`/sarah-palestine-${index%3+1}.jpg`:storyIndex===1&&index<12?['/romeo-forest.jpg','/romeo-storybird.jpg','/romeo-fox-fall.jpg','/romeo-grandma.jpg','/romeo-magic-shoes.jpg','/romeo-apology.jpg','/romeo-song.jpg','/romeo-gentle-paw.jpg','/romeo-apology-friend.jpg','/romeo-friends-smile.jpg','/romeo-singing-together.jpg','/romeo-grandma-thanks.jpg'][index]:undefined}));
   });
   stories.forEach((story,index)=>result[contentsStart+Math.floor(index/5)].entries!.push({title:story.title,author:story.author,page:starts[index]}));
   result.push({kind:'cover',label:'الغلاف الخلفي',title:'الغلاف الخلفي',text:'',cover:'/user-book-back.png'});
